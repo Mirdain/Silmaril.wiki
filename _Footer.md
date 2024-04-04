@@ -4,12 +4,12 @@ For the multibox players, a built-in follow function, and NPC input mirroring be
 
 **__Free version versus paid version.__**
 The free version is available for download anytime and gives the user some basic functionality to get started.  
-* Free features include
+*Free features include
  * Healing
  * Geomancy
  * Job Abilities are all included with the free version.
 The paid version is available through Patreon site and requires a subscription.  There are many different subscription tiers available.  To view the subscription tiers available, just visit: https://www.patreon.com/projectsilmaril/membership
-* Paid features include
+*Paid features include
  * Automated combat(Melee or ranged, weaponskills, skillchains, magic bursting)
  * Songs
  * Enfeebling/dispelling 
