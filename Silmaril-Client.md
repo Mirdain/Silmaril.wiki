@@ -4,17 +4,17 @@
 
 ## Main Window
 
-### Home
+**Home**
 
-**Status View**
+_Status View_
 
-**Controls**
+_Controls_
 
-### Debug
+**Debug**
 
-**Players**
+_Players_
 
-**Attack Table**
+_Attack Table_
 
 ### Log
 
