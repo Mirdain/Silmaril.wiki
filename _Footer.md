@@ -1,0 +1,1 @@
+[Patreon](https://www.patreon.com/ProjectSilmaril) | [YouTube](https://www.youtube.com/channel/UCuPbQCqxtFf9sggfhs3Bc0Q) | [Discord](https://discord.gg/NXzHmkmsbG) | [Latest Release](https://github.com/Mirdain/Silmaril/releases)
