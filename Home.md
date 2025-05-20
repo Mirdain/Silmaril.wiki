@@ -7,4 +7,6 @@ Please navigate the pages shown to the right for information and instructions to
 ***Recent Changes***
 
 5/19/2025 - Updates to "What is Silmaril" page.  
-12/10/2024 - Organizational updates. Healer config basic setup.
+2/08/2025 - Subscribing updated to include new key system.  
+12/10/2024 - Organizational updates. Healer config basic setup.  
+12/06/2024 - Installation instruction updated.
