@@ -6,7 +6,7 @@ Please navigate the pages shown to the right for information and instructions to
 
 ***Recent Changes***
   
-6/26/2025 - Silmaril Follow Systems page added.
+6/26/2025 - Silmaril Follow Systems page added.  
 6/25/2025 - Silmaril 201 - Pulling with Magic page added.
 6/22/2025 - Updates to Silmaril Addon page.  
 5/19/2025 - Updates to "What is Silmaril" page.  
