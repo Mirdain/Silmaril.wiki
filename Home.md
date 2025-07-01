@@ -6,6 +6,7 @@ Please navigate the pages shown to the right for information and instructions to
 
 ***Recent Changes***
   
+6/30/2025 - Added Augmentation page.  
 6/26/2025 - Silmaril Follow Systems page added.  Added fighting+combat script to Silmaril 201.  
 6/25/2025 - Silmaril 201 - Pulling with Magic page added.
 6/22/2025 - Updates to Silmaril Addon page.  
